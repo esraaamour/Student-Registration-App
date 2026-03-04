@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Student Registration App</string>
+
+    <!--  Onboarding Screen 1 -->
+    <string name="title_onboarding1_screen">Welcome to Student Registration App</string>
+    <string name="sub_title_onboarding1">Register your courses, save your academic information, and access your data anytime.</string>
+
+    <!--  Onboarding Screen 2 -->
+    <string name="title_onboarding2_screen">Simple and Fast Registration</string>
+    <string name="sub_title_onboarding2">Fill in your details, choose your courses,\n and complete your registration in minutes.</string>
+
+    <!--  Onboarding Screen 3 -->
+    <string name="title_onboarding3_screen">Ready to Get Started?</string>
+    <string name="sub_title_onboarding3">Create your account now and start managing your student journey easily.</string>
+
+    <!--  Login Screen -->
+    <string name="title_login">Login to Your Account</string>
+    <string name="student_txt">Student Id</string>
+    <string name="password_txt">Password</string>
+    <string name="no_account">No account? Sign Up</string>
+
+    <!--  Sign Up Screen -->
+    <string name="title_signup">Create a New Account</string>
+    <string name="student_name_txt">Student Name</string>
+    <string name="student_email_txt">Email</string>
+    <string name="have_account">Have an account? Login</string>
+
+
+    <!--  Dashboard Screen -->
+    <string name="welcome_message">Welcome, %1$s</string>
+
+    <!-- Buttons -->
+    <string name="next_btn">Next</string>
+    <string name="get_started_btn">Get Started</string>
+    <string name="login_btn">Login</string>
+    <string name="logout_btn">Log out</string>
+
+    <!--  String resources used for user input validation errors and success messages in the SignUpActivity -->
+     <string name="error_student_id">Student ID required</string>
+     <string name="error_name_length">Name must be at least 4 characters</string>
+     <string name="error_invalid_email">Enter valid email</string>
+     <string name="error_major_required">Major required</string>
+     <string name="error_password_length">Password must be at least 8 characters</string>
+     <string name="registration_success">Registration Successful!</string>
+
+     <!-- String resources used for login input validation errors and corresponding toast messages -->
+    <string name="error_login_id">Student ID is required</string>
+    <string name="error_login_password">Password is required</string>
+    <string name="toast_no_user">No registered user found</string>
+    <string name="toast_login_success">Login Successful!</string>
+    <string name="toast_invalid_credentials">Invalid ID or Password</string>
+
+
+</resources>
