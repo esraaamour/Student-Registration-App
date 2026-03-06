@@ -55,7 +55,7 @@ public class SignUpActivity extends AppCompatActivity {
                 String studentMajor = stMajorInputEditText.getText().toString().trim();
                 String studentPassword = stPasswordInputEditText.getText().toString().trim();
 
-                // Student ID validation
+                // Check empty fields
                 if (studentId.isEmpty()) {
                     txtIdInputLayout.setError(getString(R.string.error_student_id));
                     stIdInputEditText.requestFocus();
@@ -64,25 +64,22 @@ public class SignUpActivity extends AppCompatActivity {
                     txtIdInputLayout.setError(null);
                 }
 
-                // Name validation
-                if (studentName.length() < 4) {
-                    txtNameInputLayout.setError(getString(R.string.error_name_length));
+                if (studentName.isEmpty()) {
+                    txtNameInputLayout.setError(getString(R.string.error_name_required));
                     stNameInputEditText.requestFocus();
                     return;
                 } else {
                     txtNameInputLayout.setError(null);
                 }
 
-                // Email validation
-                if (!android.util.Patterns.EMAIL_ADDRESS.matcher(studentEmail).matches()) {
-                    txtEmailInputLayout.setError(getString(R.string.error_invalid_email));
+                if (studentEmail.isEmpty()) {
+                    txtEmailInputLayout.setError(getString(R.string.error_email_required));
                     stEmailInputEditText.requestFocus();
                     return;
                 } else {
                     txtEmailInputLayout.setError(null);
                 }
 
-                // Major validation
                 if (studentMajor.isEmpty()) {
                     txtMajorInputLayout.setError(getString(R.string.error_major_required));
                     stMajorInputEditText.requestFocus();
@@ -91,13 +88,33 @@ public class SignUpActivity extends AppCompatActivity {
                     txtMajorInputLayout.setError(null);
                 }
 
-                // Password validation
-                if (studentPassword.length() < 8) {
-                    txtPasswordInputLayout.setError(getString(R.string.error_password_length));
+                if (studentPassword.isEmpty()) {
+                    txtPasswordInputLayout.setError(getString(R.string.error_password_required));
                     stPasswordInputEditText.requestFocus();
                     return;
                 } else {
                     txtPasswordInputLayout.setError(null);
+                }
+
+                // Name length validation
+                if (studentName.length() < 4) {
+                    txtNameInputLayout.setError(getString(R.string.error_name_length));
+                    stNameInputEditText.requestFocus();
+                    return;
+                }
+
+                // Email validation
+                if (!android.util.Patterns.EMAIL_ADDRESS.matcher(studentEmail).matches()) {
+                    txtEmailInputLayout.setError(getString(R.string.error_invalid_email));
+                    stEmailInputEditText.requestFocus();
+                    return;
+                }
+
+                // Password length validation
+                if (studentPassword.length() < 8) {
+                    txtPasswordInputLayout.setError(getString(R.string.error_password_length));
+                    stPasswordInputEditText.requestFocus();
+                    return;
                 }
 
                 // Check if Student ID already exists
@@ -110,7 +127,7 @@ public class SignUpActivity extends AppCompatActivity {
                     return;
                 }
 
-                // If reached here → all inputs are valid
+                // Save data
                 SharedPreferences.Editor editor = sharedPreferences.edit();
 
                 editor.putString("studentId", studentId);
@@ -122,8 +139,7 @@ public class SignUpActivity extends AppCompatActivity {
                 editor.apply();
 
                 Toast.makeText(SignUpActivity.this, getString(R.string.registration_success), Toast.LENGTH_SHORT).show();
-                Intent intent = new Intent(SignUpActivity.this, LoginActivity.class);
-                startActivity(intent);
+                startActivity(new Intent(SignUpActivity.this, LoginActivity.class));
                 finish();
             }
         });

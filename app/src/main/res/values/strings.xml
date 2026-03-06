@@ -39,8 +39,13 @@
      <string name="error_student_id">Student ID required</string>
      <string name="error_name_length">Name must be at least 4 characters</string>
      <string name="error_invalid_email">Enter valid email</string>
-     <string name="error_major_required">Major required</string>
-     <string name="error_password_length">Password must be at least 8 characters</string>
+    <string name="error_password_length">Password must be at least 8 characters</string>
+
+    <string name="error_major_required">Major required</string>
+    <string name="error_password_required">Password required</string>
+    <string name="error_email_required">Email required</string>
+    <string name="error_name_required">Name required</string>
+
      <string name="registration_success">Registration Successful!</string>
 
      <!-- String resources used for login input validation errors and corresponding toast messages -->

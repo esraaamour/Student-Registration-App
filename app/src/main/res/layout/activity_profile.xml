@@ -5,171 +5,145 @@
     android:background="@color/white"
     xmlns:android="http://schemas.android.com/apk/res/android">
 
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
-    android:gravity="center_horizontal"
-    android:padding="16dp"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content">
-
-    <androidx.cardview.widget.CardView
-        android:layout_width="130dp"
-        android:layout_height="130dp"
-        android:layout_marginTop="30dp"
-        app:cardCornerRadius="65dp"
-        app:cardElevation="8dp"
-        app:cardBackgroundColor="@android:color/transparent">
-
-
-
-
-        <com.google.android.material.imageview.ShapeableImageView
-            android:id="@+id/profileImage"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:src="@drawable/avatar"
-            android:scaleType="centerCrop"
-            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
-            app:strokeWidth="2dp"
-            app:strokeColor="@color/gray"/>
-    </androidx.cardview.widget.CardView>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/student_name_txt"
-        android:layout_gravity="left"
-        android:textColor="@color/black"
-        android:layout_marginTop="16dp"
-        />
-
-
-    <com.google.android.material.textfield.TextInputLayout
+    <LinearLayout
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Esraa Amour"
-        android:layout_marginTop="12dp"
-        app:hintTextColor="@color/hint"
-    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+        android:layout_height="wrap_content">
 
-    <com.google.android.material.textfield.TextInputEditText
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:inputType="textPersonName"
-        android:background="@null"
-        android:clickable="false"
-        android:textColorHint="@color/gray"
-        android:cursorVisible="false"
-        android:focusable="false"/>
-</com.google.android.material.textfield.TextInputLayout>
+        <androidx.cardview.widget.CardView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="30dp"
+            app:cardCornerRadius="65dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="@android:color/transparent">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/profileImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/avatar"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/gray"/>
+
+        </androidx.cardview.widget.CardView>
 
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Student ID"
-        android:layout_gravity="left"
-        android:textColor="@color/black"
+        <!-- NAME -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Name"
+            android:textColor="@color/black"
+            android:layout_gravity="left"
+            android:layout_marginTop="16dp"/>
 
-        android:layout_marginTop="16dp"
-        />
-    <com.google.android.material.textfield.TextInputLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="202611040"
-        android:layout_marginTop="12dp">
-
-        <com.google.android.material.textfield.TextInputEditText
+        <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@null"
-            android:inputType="number"
-            android:textColorHint="@color/gray"
+            android:layout_marginTop="12dp">
 
-            android:clickable="false"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            android:cursorVisible="false"
-            android:focusable="false"/>
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/profileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:focusable="false"
+                android:cursorVisible="false"/>
 
-    </com.google.android.material.textfield.TextInputLayout>
+        </com.google.android.material.textfield.TextInputLayout>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/student_email_txt"
-        android:textColor="@color/black"
 
-        android:layout_gravity="left"
-        android:layout_marginTop="16dp"
-        />
-    <com.google.android.material.textfield.TextInputLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="esraaamour703@gmail.com"
-        app:hintTextColor="@color/gray"
-        android:layout_marginTop="12dp">
+        <!-- STUDENT ID -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID"
+            android:textColor="@color/black"
+            android:layout_gravity="left"
+            android:layout_marginTop="16dp"/>
 
-        <com.google.android.material.textfield.TextInputEditText
+        <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="textEmailAddress"
-            android:background="@null"
-            android:textColorHint="@color/gray"
+            android:layout_marginTop="12dp">
 
-            android:cursorVisible="false"
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            android:clickable="false"
-            android:focusable="false"/>
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/profileId"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:focusable="false"
+                android:cursorVisible="false"/>
 
-    </com.google.android.material.textfield.TextInputLayout>
+        </com.google.android.material.textfield.TextInputLayout>
 
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Major"
-        android:layout_gravity="left"
-        android:textColor="@color/black"
+        <!-- EMAIL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:textColor="@color/black"
+            android:layout_gravity="left"
+            android:layout_marginTop="16dp"/>
 
-        android:layout_marginTop="16dp"
-        />
-    <com.google.android.material.textfield.TextInputLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Computer Science"
-        app:hintTextColor="@color/gray"
-        android:layout_marginTop="12dp">
-
-        <com.google.android.material.textfield.TextInputEditText
+        <com.google.android.material.textfield.TextInputLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@null"
-            android:inputType="text"
-            android:textColorHint="@android:color/system_text_hint_inverse_dark"
+            android:layout_marginTop="12dp">
 
-            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-            android:clickable="false"
-            android:cursorVisible="false"
-            android:focusable="false"
-            tools:targetApi="34" />
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/profileEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:focusable="false"
+                android:cursorVisible="false"/>
 
-    </com.google.android.material.textfield.TextInputLayout>
-
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnLogout"
-        android:layout_marginTop="16dp"
-        android:layout_width="match_parent"
-        android:layout_height="66dp"
-        android:textColor="@color/white"
-        android:backgroundTint="@color/logout"
-        style="@style/Widget.Material3.Button.OutlinedButton"
-        android:text="@string/logout_btn"
-        android:elevation="@dimen/cardview_default_elevation"
-        android:textSize="20sp"
-        app:cornerRadius="12dp"
- />
+        </com.google.android.material.textfield.TextInputLayout>
 
 
-</LinearLayout>
+        <!-- MAJOR -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Major"
+            android:textColor="@color/black"
+            android:layout_gravity="left"
+            android:layout_marginTop="16dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/profileMajor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:focusable="false"
+                android:cursorVisible="false"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="66dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/logout"
+            android:text="Logout"
+            android:textSize="20sp"
+            app:cornerRadius="12dp"/>
+
+    </LinearLayout>
 </ScrollView>
